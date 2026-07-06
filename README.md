@@ -11,7 +11,7 @@
   <a href="mailto:ifaafariogun8@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Here-red?style=flat&logo=gmail" />
   </a>
-  <a href="[portfolio URL]">
+  <a href="https://moggrath.github.io">
     <img src="https://img.shields.io/badge/Portfolio-View%20Projects-green?style=flat&logo=github" />
   </a>
 </p>
@@ -83,8 +83,8 @@ Short description.
 ---
 
 ## Connect With Me
-- LinkedIn: [Connect with me here](https://www.linkedin.com/in/ifa-afariogun/)
-<!-- Portfolio: [link]  -->
+- LinkedIn: [Connect with Me Here](https://www.linkedin.com/in/ifa-afariogun/)
+- Portfolio: [My Portfolio Here](https://moggrath.github.io)
 - Email: [ifaafariogun8@gmail.com](mailto:ifaafariogun8@gmail.com)
 
 ---
