@@ -52,7 +52,6 @@ New York Institute of Technology | May 2022
 
 # IT Support, Systems, and Infrastructure Projects
 
-Placeholder
 
 <!--
 ## 🔹 [Project Name](repo-link)
